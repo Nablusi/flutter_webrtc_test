@@ -1,0 +1,6 @@
+name: webrtc_signaling_server
+description: Standalone WebSocket signaling server (no Flutter dependencies).
+publish_to: none
+
+environment:
+  sdk: ^3.0.0
